@@ -1,8 +1,8 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:00c9a7&height=220&section=header&text=Xin%20ch%C3%A0o%2C%20m%C3%ACnh%20l%C3%A0%20T%C3%BA&fontSize=44&fontColor=ffffff&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:00c9a7&height=220&section=header&text=Xin%20ch%C3%A0o%2C%20Nguy%E1%BB%85n%20Ng%E1%BB%8Dc%20T%C3%BA&fontSize=44&fontColor=ffffff&animation=fadeIn" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00C9A7&center=true&vCenter=true&width=600&lines=IoT+%26+Embedded+Developer;ESP32+%7C+STM32+%7C+CAN+Bus;Computer+Vision+%2B+Hardware" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00C9A7&center=true&vCenter=true&width=600&lines=TUIOT;IoT+%26+Embedded+Developer;ESP32+%7C+STM32+%7C+CAN+Bus;Computer+Vision+%2B+Hardware" />
 
 <br/>
 
@@ -13,52 +13,55 @@
 ## ⚡ Về mình
 
 ```yaml
-tên: Tú
-đam mê: IoT, hệ thống nhúng, AI ứng dụng
-phần cứng: [ESP32, STM32, Arduino]
-giao tiếp: [MQTT, CAN bus, RFID]
+họ_tên: Nguyễn Ngọc Tú
+biệt_danh: TUIOT
+vai_trò: IoT & Embedded Developer
+trường / công ty: (điền vào đây)
+chuyên_ngành: (điền vào đây)
+địa_điểm: (điền vào đây)
+thế_mạnh: [Hệ thống nhúng, IoT, Điều khiển tự động, Thị giác máy tính, Ô tô]
+mục_tiêu: (điền vào đây)
 ```
 
-## 🚀 Dự án nổi bật
+## 🧠 Kỹ năng
 
-<table>
-<tr>
-<td width="50%" valign="top">
+| Lĩnh vực | Công nghệ |
+|---|---|
+| Vi điều khiển | STM32F407, ESP32, Arduino |
+| Truyền thông | MQTT, CAN bus, UART, RFID |
+| Điều khiển | PID, Giải thuật di truyền, MATLAB/Simulink |
+| AI | YOLO Pose, Python |
+| Web | HTML, CSS, JavaScript, SQL, Vercel |
 
-### 🔥 [Lò nhiệt GA-PID](https://github.com/nguyenngoctu30/lo_nhiet)
-Tối ưu PID bằng giải thuật di truyền, giám sát qua web.
+## 🏆 Dự án tiêu biểu
 
-`STM32` `ESP32` `MQTT` `MATLAB`
+### 🥇 [Lò nhiệt GA-PID](https://github.com/nguyenngoctu30/lo_nhiet)
+Giải thuật di truyền tự tìm Kp, Ki, Kd, đánh giá bằng MATLAB rồi nạp xuống STM32. Giám sát thời gian thực qua web.
 
-</td>
-<td width="50%" valign="top">
+```mermaid
+flowchart LR
+  GA[Python GA] <--> M[MATLAB]
+  GA -- USB-UART --> S[STM32F407 PID]
+  S <--> E[ESP32]
+  E <-- MQTT --> W[Web Dashboard]
+```
 
-### 🚗 [Đọc ECU Santa Fe](https://github.com/nguyenngoctu30/hyndai_santafe_2010_tcid)
-Giải mã dữ liệu động cơ và hiển thị lên 4 LCD.
+### 🥈 [Theo dõi bánh răng & băng tải](https://github.com/nguyenngoctu30/dem_banh_rang)
+Ứng dụng Python có API theo dõi bánh răng, kết hợp ESP32 điều khiển băng tải và tốc độ PWM qua MQTT.
 
-`Arduino` `MCP2515` `CAN bus`
+### 🥉 [Cảnh báo té ngã](https://github.com/nguyenngoctu30/canh_bao_te_nga)
+Nhận diện tư thế người bằng YOLO Pose, có giao diện web. [Xem demo](https://canh-bao-te-nga.vercel.app)
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<details>
+<summary><b>📂 Xem thêm dự án</b></summary>
+<br/>
 
-### ⚙️ [Theo dõi bánh răng](https://github.com/nguyenngoctu30/dem_banh_rang)
-Theo dõi bánh răng và điều khiển băng tải.
+| Dự án | Điểm nổi bật |
+|---|---|
+| [Điểm danh RFID](https://github.com/nguyenngoctu30/diem_danh_asanh) | Thẻ RFID, màn hình TFT, web và cơ sở dữ liệu |
+| [Đọc ECU Santa Fe](https://github.com/nguyenngoctu30/hyndai_santafe_2010_tcid) | Giải mã dữ liệu CAN bus, hiển thị 4 LCD |
 
-`Python` `ESP32` `MQTT`
-
-</td>
-<td width="50%" valign="top">
-
-### 🧍 [Cảnh báo té ngã](https://github.com/nguyenngoctu30/canh_bao_te_nga)
-Phát hiện té ngã qua tư thế. [Xem demo](https://canh-bao-te-nga.vercel.app)
-
-`Python` `YOLO Pose`
-
-</td>
-</tr>
-</table>
+</details>
 
 ## 📊 Hoạt động
 
