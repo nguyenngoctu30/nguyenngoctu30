@@ -1,10 +1,15 @@
 <div align="center">
 
-<img width="100%" src="./banner.svg" alt="Nguyễn Ngọc Tú (TUIOT)" />
+<img width="100%" src="./banner-v3.svg" alt="Nguyễn Ngọc Tú (TUIOT)" />
 
 <br/>
 
-<img src="https://skillicons.dev/icons?i=arduino,cpp,python,html,css,js,matlab,vercel" />
+<img src="https://img.shields.io/badge/STM32-050505?style=for-the-badge&logo=stmicroelectronics&logoColor=e50914" alt="STM32" />
+<img src="https://img.shields.io/badge/ESP32-050505?style=for-the-badge&logo=espressif&logoColor=e50914" alt="ESP32" />
+<img src="https://img.shields.io/badge/Arduino-050505?style=for-the-badge&logo=arduino&logoColor=e50914" alt="Arduino" />
+<img src="https://img.shields.io/badge/Python-050505?style=for-the-badge&logo=python&logoColor=e50914" alt="Python" />
+<img src="https://img.shields.io/badge/C%2B%2B-050505?style=for-the-badge&logo=cplusplus&logoColor=e50914" alt="C++" />
+<img src="https://img.shields.io/badge/MQTT-050505?style=for-the-badge&logo=mqtt&logoColor=e50914" alt="MQTT" />
 
 </div>
 
@@ -63,8 +68,8 @@ Nhận diện tư thế người bằng YOLO Pose, có giao diện web. [Xem dem
 
 <div align="center">
 
-<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=nguyenngoctu30&theme=tokyo-night&hide_border=true" />
+<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=nguyenngoctu30&bg_color=050505&color=e50914&line=e50914&point=ffffff&hide_border=true" />
 
-<img src="https://streak-stats.demolab.com?user=nguyenngoctu30&theme=tokyonight&hide_border=true" />
+<img src="https://streak-stats.demolab.com?user=nguyenngoctu30&background=050505&ring=e50914&fire=e50914&currStreakNum=e50914&sideNums=e50914&currStreakLabel=e50914&sideLabels=e50914&dates=a33a40&hide_border=true" />
 
 </div>
