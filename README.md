@@ -1,8 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:00c9a7&height=220&section=header&text=Xin%20ch%C3%A0o%2C%20Nguy%E1%BB%85n%20Ng%E1%BB%8Dc%20T%C3%BA&fontSize=44&fontColor=ffffff&animation=fadeIn" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00C9A7&center=true&vCenter=true&width=600&lines=TUIOT;IoT+%26+Embedded+Developer;ESP32+%7C+STM32+%7C+CAN+Bus;Computer+Vision+%2B+Hardware" />
+<img width="100%" src="./banner.svg" alt="Nguyễn Ngọc Tú (TUIOT)" />
 
 <br/>
 
@@ -70,5 +68,3 @@ Nhận diện tư thế người bằng YOLO Pose, có giao diện web. [Xem dem
 <img src="https://streak-stats.demolab.com?user=nguyenngoctu30&theme=tokyonight&hide_border=true" />
 
 </div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00c9a7,100:0f2027&height=100&section=footer" />
