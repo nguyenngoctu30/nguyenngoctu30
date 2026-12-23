@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="./banner.svg" alt="Nguyễn Ngọc Tú (TUIOT)" />
+<img width="100%" src="./banner-v3.svg" alt="Nguyễn Ngọc Tú (TUIOT)" />
 
 <br/>
 
