@@ -13,12 +13,12 @@
 ## ⚡ Về mình
 
 ```yaml
-họ_tên: Nguyễn Ngọc Tú
-biệt_danh: TUIOT
-vai_trò: IoT & Embedded Developer
-chuyên_ngành: IOT và Trí tuệ nhân tạo ứng dụng
-địa_điểm: Thành phố Hồ Chí Minh
-thế_mạnh: [Hệ thống nhúng, IoT, Điều khiển tự động, Thị giác máy tính, Ô tô]
+Họ tên: Nguyễn Ngọc Tú
+Biệt danh: TUIOT
+Vai trò: IoT & Embedded Developer
+Chuyên ngành: IOT và Trí tuệ nhân tạo ứng dụng
+Địa điểm: Thành phố Hồ Chí Minh
+Thế mạnh: [Hệ thống nhúng, IoT, Điều khiển tự động, Thị giác máy tính, Ô tô]
 ```
 
 ## 🧠 Kỹ năng
