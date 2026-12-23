@@ -16,11 +16,9 @@
 họ_tên: Nguyễn Ngọc Tú
 biệt_danh: TUIOT
 vai_trò: IoT & Embedded Developer
-trường / công ty: (điền vào đây)
-chuyên_ngành: (điền vào đây)
-địa_điểm: (điền vào đây)
+chuyên_ngành: IOT và Trí tuệ nhân tạo ứng dụng
+địa_điểm: Thành phố Hồ Chí Minh
 thế_mạnh: [Hệ thống nhúng, IoT, Điều khiển tự động, Thị giác máy tính, Ô tô]
-mục_tiêu: (điền vào đây)
 ```
 
 ## 🧠 Kỹ năng
