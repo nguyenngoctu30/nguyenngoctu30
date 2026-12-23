@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="./banner-v3.svg" alt="Nguyễn Ngọc Tú (TUIOT)" />
+<img width="100%" src="./banner-v4.svg" alt="Nguyễn Ngọc Tú (TUIOT)" />
 
 <br/>
 
@@ -67,8 +67,6 @@ Nhận diện tư thế người bằng YOLO Pose, có giao diện web. [Xem dem
 ## 📊 Hoạt động
 
 <div align="center">
-
-<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=nguyenngoctu30&bg_color=050505&color=e50914&line=e50914&point=ffffff&hide_border=true" />
 
 <img src="https://streak-stats.demolab.com?user=nguyenngoctu30&background=050505&ring=e50914&fire=e50914&currStreakNum=e50914&sideNums=e50914&currStreakLabel=e50914&sideLabels=e50914&dates=a33a40&hide_border=true" />
 
